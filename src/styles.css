@@ -59,14 +59,14 @@ body {
   box-shadow: 0 10px 30px rgba(0,0,0,.25);
 }
 
-.footer {
+/* .footer {
   display: grid;
   place-items: center;
   padding: 12px;
   color: var(--muted);
   border-top: 1px solid rgba(255,255,255,.06);
   background: rgba(255,255,255,0.02);
-}
+} */
 :root {
   --bg: #131212;
   --card: #ffffff;
