@@ -1,0 +1,138 @@
+:root {
+  --bg: #fff;
+  --card: #111418;
+  --text: #e8eef4;
+  --muted: #a7b1bb;
+  --accent: #047346;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  background: linear-gradient(180deg, var(--bg), #ffffff);
+  color: var(--text);
+}
+
+.page {
+  min-height: 100%;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+.header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid rgb(247, 243, 243);
+  background: rgb(255, 255, 255);
+  backdrop-filter: blur(6px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo { filter: drop-shadow(0 2px 8px rgba(4,115,70,.6)); }
+
+.title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: .2px;
+}
+
+.frameWrap {
+  height: calc(100vh - 84px);
+  padding: 12px;
+}
+
+.frame {
+  width: 100%;
+  min-height: 100%;
+  border: 0;
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+.footer {
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  color: var(--muted);
+  border-top: 1px solid rgba(255,255,255,.06);
+  background: rgba(255,255,255,0.02);
+}
+:root {
+  --bg: #131212;
+  --card: #ffffff;
+  --text: #e8eef4;
+  --muted: #a7b1bb;
+  --accent: #047346;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  background: linear-gradient(180deg, var(--bg), #0f1419);
+  color: var(--text);
+}
+
+.page {
+  min-height: 100%;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+.header {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(255,255,255,.06);
+  background: rgba(255,255,255,0.02);
+  backdrop-filter: blur(6px);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo { filter: drop-shadow(0 2px 8px rgba(4,115,70,.6)); }
+
+.title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: .2px;
+}
+
+.frameWrap {
+  height: calc(100vh - 84px);
+  padding: 12px;
+}
+
+.frame {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: 0 10px 30px rgba(0,0,0,.25);
+}
+
+.footer {
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  color: var(--muted);
+  border-top: 1px solid rgba(255,255,255,.06);
+  background: rgba(255,255,255,0.02);
+}
