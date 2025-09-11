@@ -31,9 +31,9 @@ export default function App() {
 
       </section>
 
-      <footer className="footer">
+      {/* <footer className="footer">
         <small>© {new Date().getFullYear()} LipaGas Limited</small>
-      </footer>
+      </footer> */}
     </main>
   );
 }
