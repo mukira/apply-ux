@@ -23,7 +23,7 @@ export default function App() {
         <iframe
           src="https://docs.google.com/forms/d/e/1FAIpQLSeI5EnX77iDe8w7qGyDAUwUvOOQEbKDlO0Fvav1xig6wo7fuQ/viewform"
           width="100%"
-          height="800"
+          height="1000"
           frameborder="0"
           marginheight="0"
           marginwidth="0">
